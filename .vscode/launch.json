@@ -1,0 +1,238 @@
+{
+    // Use o IntelliSense para saber mais sobre os atributos possíveis.
+    // Focalizar para exibir as descrições dos atributos existentes.
+    // Para obter mais informações, acesse: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Sistema",
+            "request": "launch",
+            "mainClass": "Sistema",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "CadastrarAluno",
+            "request": "launch",
+            "mainClass": "CadastrarAluno",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "Calculador",
+            "request": "launch",
+            "mainClass": "Calculador",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "Decisao",
+            "request": "launch",
+            "mainClass": "Decisao",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "EscritaVendas",
+            "request": "launch",
+            "mainClass": "EscritaVendas",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "ExEscritaArquivo",
+            "request": "launch",
+            "mainClass": "ExEscritaArquivo",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "ExLeituraArquivo",
+            "request": "launch",
+            "mainClass": "ExLeituraArquivo",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "Exemplo1",
+            "request": "launch",
+            "mainClass": "Exemplo1",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "Exemplo2",
+            "request": "launch",
+            "mainClass": "Exemplo2",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "Exemplo3",
+            "request": "launch",
+            "mainClass": "Exemplo3",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "Exemplo4",
+            "request": "launch",
+            "mainClass": "Exemplo4",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "Exemplo5",
+            "request": "launch",
+            "mainClass": "Exemplo5",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "ExemploCalendar",
+            "request": "launch",
+            "mainClass": "ExemploCalendar",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "ExemploDate",
+            "request": "launch",
+            "mainClass": "ExemploDate",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "ExemploInteger",
+            "request": "launch",
+            "mainClass": "ExemploInteger",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "ExemploLocalDateTime",
+            "request": "launch",
+            "mainClass": "ExemploLocalDateTime",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "ExemploString",
+            "request": "launch",
+            "mainClass": "ExemploString",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "ExemploVet1",
+            "request": "launch",
+            "mainClass": "ExemploVet1",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "ExemploVet2",
+            "request": "launch",
+            "mainClass": "ExemploVet2",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "Exercicio1",
+            "request": "launch",
+            "mainClass": "Exercicio1",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "Exercicio2",
+            "request": "launch",
+            "mainClass": "Exercicio2",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "GeradorCoresHtml",
+            "request": "launch",
+            "mainClass": "GeradorCoresHtml",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "GerarPrecoVenda",
+            "request": "launch",
+            "mainClass": "GerarPrecoVenda",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "LeituraVendas",
+            "request": "launch",
+            "mainClass": "LeituraVendas",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "LerDados",
+            "request": "launch",
+            "mainClass": "LerDados",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "Loja",
+            "request": "launch",
+            "mainClass": "Loja",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "OperacoesMatematicas",
+            "request": "launch",
+            "mainClass": "OperacoesMatematicas",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "Repeticao",
+            "request": "launch",
+            "mainClass": "Repeticao",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "SistemaEscolar",
+            "request": "launch",
+            "mainClass": "SistemaEscolar",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "Utilizador",
+            "request": "launch",
+            "mainClass": "Utilizador",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "VetA",
+            "request": "launch",
+            "mainClass": "VetA",
+            "projectName": "intro_java_e62b3b5f"
+        },
+        {
+            "type": "java",
+            "name": "VetB",
+            "request": "launch",
+            "mainClass": "VetB",
+            "projectName": "intro_java_e62b3b5f"
+        }
+    ]
+}
